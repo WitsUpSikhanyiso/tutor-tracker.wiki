@@ -44,7 +44,7 @@ Schedule: taiga.io
 
 3. Architecturally Significant Use Cases
 Use Case Diagram:
-!https://github.com/WitsUpSikhanyiso/tutor-tracker/blob/master/wiki/user%20Diagram.png!
+![](https://github.com/WitsUpSikhanyiso/tutor-tracker/blob/master/wiki/user%20Diagram.png)
 
 *4.Process view*
 It elaborates the run time behavior of the system. The Activity diagram illustrates the tutor tracker organized as executable processes. Processes exist to exist to capture, retain and organize tutor information, as would be specified by the tutor.
