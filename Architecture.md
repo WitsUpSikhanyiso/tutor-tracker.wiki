@@ -62,4 +62,4 @@ Component Diagram:
 A deployment diagram is shown below to visualise the software to hardware implementation of the system. The deployment diagram illustrates the flow of data from the moment enters data until the functionality is performed by the system.
 
 Deployment diagram:
-!https://github.com/WitsUpSikhanyiso/tutor-tracker/blob/master/wiki/Untitled%20Diagram(4).png!
+![](https://github.com/WitsUpSikhanyiso/tutor-tracker/blob/master/wiki/Untitled%20Diagram(4).png)
